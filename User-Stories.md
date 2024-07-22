@@ -50,7 +50,7 @@ So that I can easily log out to keep my information secure.
 5. Channel Management
 As a logged in user, I want to be able to create and manage multiple channels for different topics or groups.
 
-## 1. Server Management CRUD
+## 1. Server CRUD
 
 ### Creating Servers
 
