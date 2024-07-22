@@ -169,6 +169,17 @@ Other users in the channel will see that the message has been deleted in real-ti
 Example:
 I click the "Delete" button next to my message.
 The message is removed from the chat window, and other users see that the message has been deleted, often with a placeholder indicating that a message was removed.
+
+## 4. Server Membership
+
+As a logged-in user, I want to be able to join and leave servers.
+
+**When I'm on the /servers page**
+
+I can join a server by clicking a join button.
+I can leave a server by clicking a leave button.
+So that I can manage my server memberships.
+
  
 
 
