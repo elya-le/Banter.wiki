@@ -50,7 +50,45 @@ So that I can easily log out to keep my information secure.
 5. Channel Management
 As a logged in user, I want to be able to create and manage multiple channels for different topics or groups.
 
-## 1. Channel CRUD
+## 1. Server Management CRUD
+
+### Creating Servers
+
+As a logged-in user, I want to be able to create a new server.
+
+**When I'm on the /new-server page**
+
+I can create a new server by entering a name and description.
+So that I can organize conversations by topic or group.
+
+### Viewing Servers
+
+As a logged-in user, I want to be able to see a list of all available servers.
+
+**When I'm on the /servers page**
+
+I can see a list of all available servers.
+So that I can select and join the servers I'm interested in.
+
+### Editing Servers
+
+As a logged-in user, I want to be able to edit the details of servers I have created.
+
+**When I'm on the /servers/:id page**
+
+I can edit the name and description of my servers.
+So that I can update information as needed.
+
+### Deleting Servers
+
+As a logged-in user, I want to be able to delete servers I have created.
+
+**When I'm on the /servers/:id page**
+
+I can delete my servers.
+So that I can remove servers that are no longer needed.
+
+## 2. Channel CRUD
 
 ### Creating Channels
 
@@ -73,7 +111,7 @@ So that I can select and join the channels I'm interested in.
 **When I'm on the /channels/:id**
 **page**
 
-I can edit the name and description of channels I have created.
+I can edit the name of channels I have created.
 So that I can update information as needed.
 
 ### Deleting Channels
@@ -85,7 +123,7 @@ So that I can update information as needed.
 I can delete channels I have created.
 So that I can remove channels that are no longer needed.
 
-## 2. Real-time Messaging CRUD
+## 3. Real-time Messaging CRUD
 
 As a logged in user, I want to be able to send and receive messages in real-time within a channel.
 
@@ -132,45 +170,6 @@ Example:
 I click the "Delete" button next to my message.
 The message is removed from the chat window, and other users see that the message has been deleted, often with a placeholder indicating that a message was removed.
  
-## 3.Server Management CRUD 
-
-### Creating Servers
-
-As a logged-in user, I want to be able to create a new server.
-
-**When I'm on the /new-server page**
-
-I can create a new server by entering a name and description.
-So that I can organize conversations by topic or group.
-
-### Viewing Servers
-
-As a logged-in user, I want to be able to edit the details of servers I have created.
-
-**When I'm on the /servers/:id page**
-
-I can see a list of all available servers.
-So that I can select and join the servers I'm interested in.
-
-### Editing Servers
-
-**When I'm on the /servers/:id page**
-
-I can edit the name and description of my servers.
-So that I can update information as needed.
-
-As a logged-in user, I want to be able to delete servers I have created.
-
-### Deleting Servers
-
-As a logged-in user, I want to be able to delete servers I have created.
-
-**When I'm on the /servers/:id page**
-
-I can delete my servers.
-So that I can remove servers that are no longer needed.
-
-
 
 
 ## Bonus 
